@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  
+  
+</head>
+
+<body>
+  <div class="todo-container">
+    <h2>📌 Advanced To-Do List</h2>
+    
+    <div class="filters">
+      <input type="text" id="searchTask" placeholder="🔍 Search task...">
+      <select id="filterTasks">
+        <option value="all">All</option>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+      </select>
+    </div>
+    
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="Enter a task">
+      <button onclick="addTask()">Add</button>
+    </div>
+    
+    <ul id="taskList"></ul>
+    
+    <button class="clear-btn" onclick="clearAll()">🗑️ Clear All</button>
+  </div>
+  
+  
+  <script src="main.js" type="text/javascript" charset="utf-8"></script>
+</body>
+
+</html>
